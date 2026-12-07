@@ -393,7 +393,7 @@ int main() {
 
     do {
         printf("\n================================\n");
-        printf("       SMART SAVING SYSTEM      \n");
+        printf("       SISTEM WISHLIST DENGAN PERENCANAAN TABUNGAN     \n");
         printf("================================\n");
         printf("1. Tambah Barang\n");
         printf("2. Tampilkan Wishlist\n");
