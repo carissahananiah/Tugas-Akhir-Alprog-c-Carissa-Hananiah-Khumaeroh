@@ -104,9 +104,9 @@ void tambahTabungan() {
     int jumlahHari;
 
     if (jumlahTransaksi >= 100) {
-        printf("Riwayat tabungan sudah penuh!\n");
-        return;
-    }
+    printf("Riwayat tabungan sudah penuh!\n");
+    return;
+}
 
     printf("\n=== TAMBAH TABUNGAN ===\n");
 
@@ -393,7 +393,7 @@ int main() {
 
     do {
         printf("\n================================\n");
-        printf("       SISTEM WISHLIST DENGAN PERENCANAAN TABUNGAN     \n");
+        printf("          SMART SAVING SYSTEM\n");
         printf("================================\n");
         printf("1. Tambah Barang\n");
         printf("2. Tampilkan Wishlist\n");
